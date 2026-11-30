@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "usage-band",
+  "owner": {
+    "name": "Wei Wen",
+    "url": "https://github.com/ringleading"
+  },
+  "description": "Context window and 5h/7d usage bars above the Claude Code prompt",
+  "plugins": [
+    {
+      "name": "usage-band",
+      "source": "./",
+      "description": "Context window and 5h/7d usage bars above the Claude Code prompt"
+    }
+  ]
+}

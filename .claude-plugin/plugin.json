@@ -1,0 +1,14 @@
+{
+  "name": "usage-band",
+  "version": "0.2.0",
+  "description": "Context window and 5h/7d usage bars above the Claude Code prompt",
+  "author": {
+    "name": "Wei Wen",
+    "url": "https://github.com/ringleading"
+  },
+  "homepage": "https://github.com/ringleading/usage-band",
+  "repository": "https://github.com/ringleading/usage-band",
+  "license": "MIT",
+  "keywords": ["usage", "context", "rate-limit", "statusline"],
+  "types": "./types/index.d.ts"
+}
